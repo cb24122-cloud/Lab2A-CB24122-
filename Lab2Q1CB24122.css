@@ -1,0 +1,134 @@
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+}
+
+.navbar {
+    background-color: #f8f8f8;
+    border-bottom: 1px solid #ddd;
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+}
+
+.navbar li a {
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.navbar li a:hover {
+    background-color: #333;
+    color: white;
+}
+
+.main-header {
+    background-image: url('FK4.png'); 
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 30px;
+    position: relative;
+}
+
+.main-header::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.main-header h1, 
+.main-header .overview, 
+.main-header .facts-figures {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 20px;
+}
+
+.main-header h1 {
+    font-size: 28px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+    padding-bottom: 10px;
+}
+
+.overview p {
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+.facts-figures h2 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.stats {
+    display: flex;
+    gap: 40px;
+}
+
+.stat-item h3 {
+    font-size: 32px;
+}
+
+.stat-item p {
+    font-size: 14px;
+}
+
+.programs-section {
+    background-color: #66cdaa; 
+    padding: 30px;
+    color: #333;
+}
+
+.programs-section h2 {
+    margin-bottom: 15px;
+}
+
+.program-category > ul {
+    margin-left: 20px;
+}
+
+.program-category > ul > li {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.program-category ul ul {
+    margin-left: 20px;
+    list-style-type: disc;
+}
+
+.program-category ul ul li {
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.program-category a {
+    color: #000;
+    text-decoration: underline;
+}
+
+.program-category a:hover {
+    color: #fff;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #fff;
+    font-size: 12px;
+    color: #666;
+    border-top: 1px solid #ddd;
+}
